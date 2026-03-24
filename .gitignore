@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments & dependencies
+venv/
+node_modules/
+.venv/
+env/
+
+# Generated results & data (too large for Git)
+**/results*/
+**/final_results/
+**/final_logs/
+**/result_f_s/
+**/artifacts/train/
+**/saved_probabilities/
+**/saved_oof_features/
+**/plots*/
+**/logs/
+
+# Model outputs
+**/*.npz
+
+# Log files
+**/*.log
+nohup.out
+nohup_*.log
+master_log.txt
+run_log.txt
+
+# Environment & secrets
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
